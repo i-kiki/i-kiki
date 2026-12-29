@@ -2,7 +2,7 @@
 
 ![A black pixel cat with bright green eyes watches code rain in a moonlit gothic alley](./assets/banner.gif)
 
-# `> hello, i'm kiki_`
+# ![Hello, I'm Kiki](./assets/typing-hello.gif)
 
 **Information security · Networks · AI tools · Product thinking**
 
@@ -10,13 +10,13 @@
 
 </div>
 
-## `> about me_`
+## ![About me](./assets/sections/01.gif)
 
 I'm Kiki, an early-career learner exploring information security, networks and the space where technology meets people. I enjoy practical projects, thoughtful design, teamwork and learning with AI tools.
 
 *Early-career learner; skills come from coursework and self-study.*
 
-## `> school 21 / project chapters_`
+## ![School 21 projects](./assets/sections/02.gif)
 
 Follow a chapter to explore the projects and the concepts I practised. Game of Life was a team project.
 
@@ -64,7 +64,7 @@ Follow a chapter to explore the projects and the concepts I practised. Game of L
 
 [Open the complete School 21 portfolio](https://github.com/i-kiki/school21-portfolio)
 
-## `> skill inventory_`
+## ![Skill inventory](./assets/sections/03.gif)
 
 **CODE**
 
@@ -90,7 +90,7 @@ Follow a chapter to explore the projects and the concepts I practised. Game of L
 
 <img src="./assets/skills/manual-qa-theory.svg" alt="Manual QA theory" width="150" /> <img src="./assets/skills/javascript-basics.svg" alt="JavaScript basics" width="150" /> <img src="./assets/skills/product-management.svg" alt="Product management" width="150" /> 
 
-## `> learning path_`
+## ![Learning path](./assets/sections/04.gif)
 
 **University** · Information Security  
 **School 21** · Cybersecurity and programming projects  
