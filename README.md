@@ -21,44 +21,30 @@ I'm Kiki, an early-career learner exploring information security, networks and t
 Follow a chapter to explore the projects and the concepts I practised. Game of Life was a team project.
 
 <details open>
-<summary><strong>CHAPTER 01 / C / PROGRAMMING</strong></summary>
+<summary><strong>CHAPTER 01 / SCHOOL 21 PISCINE</strong></summary>
 
-[![CONTROL FLOW: Conditions, loops and input in C. Skills and topics: C, BRANCHING, LOOPS, I/O.](./assets/cards/control-flow.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/02-control-flow)
-
-[![POINTERS & ARRAYS: Pointers, arrays and search in C. Skills and topics: C, POINTERS, ARRAYS, SEARCH.](./assets/cards/pointers.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/03-pointers-and-arrays)
-
-[![MODULAR C: A C project with reusable modules. Skills and topics: C, MODULES, HEADERS, MAKE.](./assets/cards/modular-c.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/04-modular-programming)
-
-[![STRUCTURES / LISTS / STACK: C structures, lists and stacks. Skills and topics: C, STRUCTS, LISTS, STACK.](./assets/cards/structures.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/05-structures-and-data-structures)
-
-[![GAME OF LIFE: A cellular automaton in C. Skills and topics: C, CELLS, TERMINAL, TEAM. Team project.](./assets/cards/game-of-life.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/06-game-of-life)
-
-</details>
-
-<details>
-<summary><strong>CHAPTER 02 / LINUX &amp; GIT</strong></summary>
-
-[![LINUX & GIT: Shell and version control basics. Skills and topics: LINUX, SHELL, GIT.](./assets/cards/linux-git.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/01-linux-and-git)
+<p align="center">
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/01-linux-and-git"><img src="./assets/cards/linux-git.svg" alt="LINUX &amp; GIT: Shell and version control basics. Skills and topics: LINUX, SHELL, GIT." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/02-control-flow"><img src="./assets/cards/control-flow.svg" alt="CONTROL FLOW: Conditions, loops and input in C. Skills and topics: C, BRANCHING, LOOPS, I/O." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/03-pointers-and-arrays"><img src="./assets/cards/pointers.svg" alt="POINTERS &amp; ARRAYS: Pointers, arrays and search in C. Skills and topics: C, POINTERS, ARRAYS, SEARCH." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/04-modular-programming"><img src="./assets/cards/modular-c.svg" alt="MODULAR C: A C project with reusable modules. Skills and topics: C, MODULES, HEADERS, MAKE." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/05-structures-and-data-structures"><img src="./assets/cards/structures.svg" alt="STRUCTURES / LISTS / STACK: C structures, lists and stacks. Skills and topics: C, STRUCTS, LISTS, STACK." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/c-programming/06-game-of-life"><img src="./assets/cards/game-of-life.svg" alt="GAME OF LIFE: A cellular automaton in C. Skills and topics: C, CELLS, TERMINAL, TEAM. Team project." width="460" /></a><br />
+</p>
 
 </details>
 
 <details>
-<summary><strong>CHAPTER 03 / NETWORKS</strong></summary>
+<summary><strong>CHAPTER 02 / SCHOOL 21 CYBERSECURITY</strong></summary>
 
-[![NETWORKING I: Addressing, ARP and multicast. Skills and topics: GNS3, IP, ARP.](./assets/cards/networking-i.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/01-network-fundamentals)
-
-[![NETWORKING II: Routing and network services. Skills and topics: DNS, DHCP, NTP, SSH.](./assets/cards/networking-ii.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/02-network-services)
-
-[![NETWORKING III: Explore segmentation and routing. Skills and topics: VLAN, OSPF, HSRP.](./assets/cards/networking-iii.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/03-network-infrastructure)
-
-[![TRAFFIC ANALYSIS: Packets and network captures. Skills and topics: WIRESHARK, PCAP, SCAPY.](./assets/cards/traffic-analysis.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/04-traffic-analysis)
-
-</details>
-
-<details>
-<summary><strong>CHAPTER 04 / SECURITY</strong></summary>
-
-[![LINUX SECURITY: Linux setup and system protection. Skills and topics: LINUX, BASH, ACCESS.](./assets/cards/linux-security.svg)](https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/05-linux-security)
+<p align="center">
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/01-network-fundamentals"><img src="./assets/cards/networking-i.svg" alt="NETWORKING I: Addressing, ARP and multicast. Skills and topics: GNS3, IP, ARP." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/02-network-services"><img src="./assets/cards/networking-ii.svg" alt="NETWORKING II: Routing and network services. Skills and topics: DNS, DHCP, NTP, SSH." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/03-network-infrastructure"><img src="./assets/cards/networking-iii.svg" alt="NETWORKING III: Explore segmentation and routing. Skills and topics: VLAN, OSPF, HSRP." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/04-traffic-analysis"><img src="./assets/cards/traffic-analysis.svg" alt="TRAFFIC ANALYSIS: Packets and network captures. Skills and topics: WIRESHARK, PCAP, SCAPY." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio/tree/main/cybersecurity/05-linux-security"><img src="./assets/cards/linux-security.svg" alt="LINUX SECURITY: Linux setup and system protection. Skills and topics: LINUX, BASH, ACCESS." width="460" /></a><br />
+  <a href="https://github.com/i-kiki/school21-portfolio"><img src="./assets/cards/cryptography.svg" alt="CRYPTOGRAPHY BASICS: introductory encoding, hashing and encryption. Project folder not yet linked." width="460" /></a><br />
+</p>
 
 </details>
 
